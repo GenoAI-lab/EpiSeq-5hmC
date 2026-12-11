@@ -1,6 +1,6 @@
 # EpiSeq-5hmC
 
-**Discriminating 5-hydroxymethylcytosine from 5-methylcytosine at base resolution by integrating DNA sequence and chromatin features**
+**Discriminating 5-hydroxymethylcytosine-enriched from 5-methylcytosine-dominant CpG sites by integrating DNA sequence and chromatin features**
 
 EpiSeq-5hmC is a dual-stream convolutional neural network that integrates DNA sequence context and tissue-matched chromatin features to distinguish 5hmC-enriched from 5mC-dominant CpG sites in seven adult mouse tissues. The released model achieved an AUROC of 0.9494 and 89.06% accuracy on the representative validation split (chr2, chr14, chr17, and chr18).
 
@@ -219,10 +219,7 @@ For the independent chromosome test, a separate full model of the same architect
 
 If you use EpiSeq-5hmC in your research, please cite:
 
-```
-Kim W, Bang H. EpiSeq-5hmC: Discriminating 5-hydroxymethylcytosine from 5-methylcytosine 
-at base resolution by integrating DNA sequence and chromatin features (2026)
-```
+Bang H. EpiSeq-5hmC: Discriminating 5-hydroxymethylcytosine-enriched from 5-methylcytosine-dominant CpG sites by integrating DNA sequence and chromatin features (2026).
 
 ## License
 
